@@ -1,6 +1,6 @@
 FROM node:24.13.0-bookworm-slim AS build
 WORKDIR /src
-RUN corepack enable && corepack prepare pnpm@11.0.5 --activate
+RUN corepack enable && corepack prepare pnpm@11.29.1 --activate
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY packages/proxy/package.json packages/proxy/package.json
 RUN pnpm install --frozen-lockfile
